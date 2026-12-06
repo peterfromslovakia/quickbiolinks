@@ -1,33 +1,10 @@
-# 🧩 Peter Obala – QuickBioLinks (fork)
+# QuickBioLinks
 
-This repository is a **forked and customized** version of [QuickBioLinks](https://github.com/mackenly/quickbiolinks) originally created by [@mackenly](https://github.com/mackenly).
+[![Live](https://img.shields.io/badge/live-peterfromslovakia-blue)](https://peterfromslovakia.github.io/quickbiolinks/)
+[![Fork](https://img.shields.io/badge/fork-mackenly%2Fquickbiolinks-lightgrey)](https://github.com/mackenly/quickbiolinks)
 
----
+Fork projektu [QuickBioLinks](https://github.com/mackenly/quickbiolinks) od [@mackenly](https://github.com/mackenly), prispôsobený pre moje odkazy.
 
-## 💡 What is this?
+Jednoduchá bio stránka so všetkými dôležitými odkazmi na jednom mieste — GitHub, LinkedIn, YouTube, Instagram, TikTok, Facebook a web.
 
-I created a simple, Apple-style bio page that includes all my important links in one place:
-
-- GitHub
-- LinkedIn
-- YouTube
-- Instagram
-- TikTok
-- My website
-- Facebook
-
----
-
-## 🌍 Live site:
-👉 [https://peterfromslovakia.github.io/quickbiolinks/](https://peterfromslovakia.github.io/quickbiolinks/)
-
----
-
-## 👨‍💻 Why?
-
-This page serves as my **personal link hub** – a place to quickly share all important social and web links through one clean and elegant page.  
-Perfect for sharing via social media, email signatures, or QR codes.
-
----
-
-## 🎨 Customized by: **Peter Obala**
+**Live:** https://peterfromslovakia.github.io/quickbiolinks/
